@@ -1,5 +1,5 @@
 @import "menu.css";
-
+@import "natalStyle.css";
 html,
 body {
   padding: 0px;
@@ -36,6 +36,7 @@ body {
   font-size: 5.5rem;
 }
 
+.dias,
 .horas,
 .minutos,
 .segundos {
