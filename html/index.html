@@ -48,9 +48,25 @@
       </footer>
     </div>
   </main>
-  <section></section>
-  <footer></footer>
+
+  <div>
+    <h1>TEMPO RESTANTE: <span class="testando"></span></h1>
+  </div>
+  <form name="tempo" id="tempo">
+    <label for="tempoN">Nome</label>
+    <input type="number" name="tempoN" id="tempoNumber">
+    <select type="text" id="timer">
+      <option value="0">0</option>
+      <option value="100000">100000</option>
+      <option value="20000">20000</option>
+      <option value="30000">30000</option>
+    </select>
+
+  </form>
+
+
   <script type="module" src="/js/script.js"></script>
+  <script type="module" src="/cronometro.js"></script>
 </body>
 
 </html>

@@ -2,10 +2,9 @@ function ateONatalF() {
   let natalDate = new Date(2025, 11, 25, 0, 0, 2, 1000);
   let userDate = new Date();
   let natalMS = natalDate - userDate;
-  let totalDay = Number(
-    (natalDate - userDate) / (24 * 60 * 60 * 1000)
-  ).toFixed();
-  let totalHours = Math.floor((natalMS / (1000 * 60 * 60)) % 24);
+  let totalDay = Math.ceil((natalDate - userDate) / (24 * 60 * 60 * 1000));
+
+  let totalHours = Math.ceil((natalMS / (1000 * 60 * 60)) % 24);
   let totalMinutes = Math.floor((natalMS / (1000 * 60)) % 60);
   let totalSeconds = Math.floor((natalMS / 1000) % 60);
   let dias = document.querySelector(".natal-dias p");
