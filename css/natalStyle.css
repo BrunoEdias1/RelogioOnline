@@ -15,7 +15,7 @@
   padding: 80px;
   height: 80vh;
   background-color: rgb(160, 17, 4);
-  background-image: url("natal-removebg-preview.png");
+  background-image: url("/img/natal.png");
   background-repeat: no-repeat;
   background-position: bottom left;
   position: relative;
@@ -23,7 +23,7 @@
 }
 
 .natal-container::before {
-  content: url("natal2-removebg-preview.png");
+  content: url("/img/natal2.png");
   position: absolute;
   left: 1300px;
   top: 240px;
@@ -60,4 +60,10 @@
   background-color: #3e3c3c;
   box-shadow: 0px 0px 15px black;
   border-radius: 16px;
+}
+.direitos {
+  margin: 0px;
+  padding: 0px;
+  height: auto;
+  width: auto;
 }
